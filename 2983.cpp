@@ -28,9 +28,9 @@ int main() {
     std::cin.tie(nullptr);
     int n = 0., m = 0,k = 0;
     std::cin >> n >> m >> k;
-    std::vector<std::vector<int>> grid(n,std::vector<int>(m + 1, -1145));
-    std::vector<std::vector<int>> f(n,std::vector<int>(m + 1, -1145));
-    std::vector<std::vector<std::vector<int>>> d(n + 1,std::vector<std::vector<int>>(m + 1,std::vector<int> (k + 1,0)));
+    std::vector<std::vector<int>> grid(n + 1,std::vector<int>(m + 1, -1145));
+    std::vector<std::vector<int>> f(n + 1,std::vector<int>(m + 1, -1145));
+    std::vector<std::vector<std::vector<int>>> d(n + 1,std::vector<std::vector<int>>(m + 1,std::vector<int>(k + 1,0)));
     for(int i = 1;i <= n;i ++){
         for(int j = 1;j <= m;j ++){
             std::cin >> grid[i][j];
