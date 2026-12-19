@@ -48,6 +48,7 @@ int main() {
                 d[i][j] = d[i][j - 1];
             }
             update(grid[i][j],d[i][j]);
+            f[i][j] += grid[i][j];
         }
     }
     std::cout << f[n][m] + d[n][m][k];
